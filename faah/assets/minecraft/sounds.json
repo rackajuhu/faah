@@ -1,0 +1,10 @@
+{
+  "random.break": {
+    "sounds": [
+      {
+        "name": "random/break",
+        "stream": false
+      }
+    ]
+  }
+}
